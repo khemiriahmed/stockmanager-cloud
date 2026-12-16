@@ -33,7 +33,7 @@ Application web de gestion de stock, de commandes clients et de facturation. Le 
 ## Stack technique
 
 | Couche | Technologies |
-| --- | --- |
+
 | Backend | Java 21, Spring Boot 3.5, Spring Security, Spring Data JPA, Flyway |
 | Base de données | PostgreSQL 16 |
 | Authentification | JWT (JJWT), BCrypt |
